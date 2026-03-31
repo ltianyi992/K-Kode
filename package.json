@@ -1,0 +1,53 @@
+{
+  "name": "k-kode",
+  "version": "0.1.0-alpha.1",
+  "private": false,
+  "description": "K kode (kk) is a Windows-first terminal coding agent backed by Moonshot Kimi.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ltianyi992/K-Kode.git"
+  },
+  "homepage": "https://github.com/ltianyi992/K-Kode",
+  "bugs": {
+    "url": "https://github.com/ltianyi992/K-Kode/issues"
+  },
+  "keywords": [
+    "cli",
+    "agent",
+    "terminal",
+    "windows",
+    "kimi",
+    "moonshot",
+    "coding-agent"
+  ],
+  "files": [
+    "dist",
+    "src",
+    "scripts",
+    "README.md",
+    "LICENSE",
+    "tsconfig.json"
+  ],
+  "bin": {
+    "kk": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "start:mock": "node dist/cli.js --prompt \"List files in this project briefly and use tools if needed.\"",
+    "link:local": "npm link"
+  },
+  "packageManager": "npm@10",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}

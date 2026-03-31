@@ -1,0 +1,10 @@
+import { ToolActivitySummary } from "./toolGroupSummary.js";
+export declare function renderAssistantHeader(): string;
+export declare function renderUserMessage(text: string): string;
+export declare function renderAssistantStatus(status: string): string;
+export declare function renderThinkingStatus(verb: string, elapsedSeconds?: number): string;
+export declare function renderActiveToolStatus(toolName: string, argsJson: string, elapsedSeconds?: number): string;
+export declare function renderToolCall(toolName: string, argsJson: string): string;
+export declare function renderToolResult(toolName: string, output: string, ok: boolean): string;
+export declare function renderAssistantAnswer(text: string, hadToolActivity: boolean): string;
+export declare function renderToolActivitySummary(summary: ToolActivitySummary): string;

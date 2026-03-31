@@ -1,0 +1,14 @@
+export declare const ANSI_RESET = "\u001B[0m";
+export declare const ANSI_DIM = "\u001B[2m";
+export declare const ANSI_BOLD = "\u001B[1m";
+export declare const ANSI_WHITE = "\u001B[37m";
+export declare const ANSI_BRIGHT_WHITE = "\u001B[97m";
+export declare const ANSI_ORANGE = "\u001B[38;5;209m";
+export declare const ANSI_GRAY = "\u001B[38;5;245m";
+export declare const ANSI_GREEN = "\u001B[38;5;114m";
+export declare const ANSI_RED = "\u001B[38;5;203m";
+export declare const ANSI_PINK = "\u001B[38;5;204m";
+export declare const ANSI_LAVENDER = "\u001B[38;5;147m";
+export declare const ANSI_BG_INPUT = "\u001B[48;5;238m";
+export declare const ANSI_CLEAR_LINE = "\u001B[2K";
+export declare function colorize(text: string, ...codes: string[]): string;
