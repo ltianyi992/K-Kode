@@ -1,6 +1,6 @@
 # K kode
 
-K kode (`kk`) is a Windows-first terminal coding agent inspired by Claude Code and backed by Moonshot Kimi.
+K kode (`kkode`) is a Windows-first terminal coding agent inspired by Claude Code and backed by Moonshot Kimi.
 
 Status: `0.1.0-alpha.1`
 
@@ -49,14 +49,16 @@ node .\dist\cli.js
 
 Because the compiled `dist/` output is committed, end users do not need to build the project just to try the alpha.
 
-## Install As `kk`
+## Install As `kkode`
 
-To make `kk` available as a command from your terminal:
+To make `kkode` available as a command from your terminal:
 
 ```powershell
 cd K-Kode
 .\scripts\install-local.ps1
 ```
+
+This installer rewrites the global Windows launchers so PowerShell users can type `kkode` directly without changing execution policy.
 
 Or run the underlying command yourself:
 
@@ -68,6 +70,12 @@ After linking:
 
 ```powershell
 $env:MOONSHOT_API_KEY="your-key"
+kkode
+```
+
+Compatibility alias:
+
+```powershell
 kk
 ```
 

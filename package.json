@@ -31,6 +31,7 @@
     "tsconfig.json"
   ],
   "bin": {
+    "kkode": "./dist/cli.js",
     "kk": "./dist/cli.js"
   },
   "scripts": {

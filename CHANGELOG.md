@@ -10,6 +10,8 @@ Initial public alpha release.
 
 ### Added
 
+- global `kkode` command with `kk` compatibility alias
+- Windows-friendly local installer that rewrites global launchers for PowerShell
 - Windows-first terminal coding agent powered by Moonshot Kimi.
 - Local REPL flow with session persistence and resume support.
 - One-shot prompt mode with `--prompt` and `--plain-output`.
