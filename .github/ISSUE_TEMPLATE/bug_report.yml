@@ -1,0 +1,44 @@
+name: Bug report
+description: Report a problem with K kode
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the bug and the user-facing impact.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the exact steps, prompt, or command.
+      placeholder: |
+        1. Run `kk`
+        2. Enter `...`
+        3. Observe `...`
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js version
+      placeholder: e.g. 20.19.0
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: e.g. Windows 11 24H2
+  - type: input
+    id: launch
+    attributes:
+      label: Launch command
+      placeholder: e.g. node .\dist\cli.js
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output
+      description: Paste terminal output or screenshots if helpful.

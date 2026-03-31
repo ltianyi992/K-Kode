@@ -6,6 +6,14 @@ Status: `0.1.0-alpha.1`
 
 This is an early alpha. The core loop is usable, but the product is still being actively refined.
 
+## Project Links
+
+- [Roadmap](./ROADMAP.md)
+- [Changelog](./CHANGELOG.md)
+- [Contributing](./CONTRIBUTING.md)
+- [Architecture](./docs/ARCHITECTURE.md)
+- [License](./LICENSE)
+
 ## What It Can Do
 
 - chat in the terminal about the current project
